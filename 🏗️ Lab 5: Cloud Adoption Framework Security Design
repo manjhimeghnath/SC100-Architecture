@@ -1,0 +1,878 @@
+# 🏗️ Lab 5: Cloud Adoption Framework Security Design
+
+### *Designing Secure Azure Landing Zones with Governance, Identity, and Multi-Subscription Security Architecture*
+
+---
+
+# 🎯 Executive Summary
+
+The Microsoft Cloud Adoption Framework (CAF) provides proven guidance for planning, governing, securing, and operating cloud environments at scale. Security Architects play a critical role in ensuring cloud environments are designed with security, governance, compliance, and operational excellence from the beginning.
+
+In this lab, you will design and implement a **Cloud Adoption Framework Security Architecture** using Azure Landing Zones, Governance Controls, Security Baselines, Microsoft Entra ID Integration, and Multi-Subscription Strategy. You will learn how enterprise organizations establish scalable, secure, and compliant cloud foundations that support business growth while maintaining strong security and governance controls.
+
+Upon completion of this lab, you will possess Microsoft Cybersecurity Architect-level knowledge for designing enterprise Azure environments aligned with Microsoft Cloud Adoption Framework and Well-Architected Framework principles.
+
+---
+
+# 🧠 Learning Objectives
+
+By completing this lab, you will be able to:
+
+✅ Understand Azure Landing Zone Architecture
+
+✅ Design Enterprise Scale Cloud Governance
+
+✅ Implement Security Baselines
+
+✅ Integrate Microsoft Entra ID for Identity Security
+
+✅ Build Multi-Subscription Security Models
+
+✅ Deploy Azure Policy Governance Controls
+
+✅ Design Management Group Hierarchies
+
+✅ Implement Resource Organization Standards
+
+✅ Apply Zero Trust Security Principles
+
+✅ Design Secure Enterprise Cloud Foundations
+
+---
+
+# 🏛️ Cloud Adoption Framework Overview
+
+The Microsoft Cloud Adoption Framework consists of five major lifecycle phases:
+
+```mermaid
+flowchart LR
+
+A[Strategy]
+--> B[Plan]
+--> C[Ready]
+
+C --> D[Adopt]
+
+D --> E[Govern]
+
+E --> F[Manage]
+```
+
+---
+
+# 🏗️ Reference Architecture
+
+```mermaid
+flowchart TB
+
+A[Microsoft Entra ID]
+
+A --> B[Management Groups]
+
+B --> C[Platform Subscription]
+
+B --> D[Landing Zone Subscription 1]
+
+B --> E[Landing Zone Subscription 2]
+
+B --> F[Landing Zone Subscription N]
+
+C --> G[Security Services]
+
+C --> H[Monitoring]
+
+C --> I[Networking]
+
+D --> J[Production Workloads]
+
+E --> K[Development Workloads]
+
+F --> L[Business Applications]
+```
+
+---
+
+# 📚 Architectural Focus Areas
+
+| CAF Component | Security Architect Responsibility |
+|--------------|-----------------------------------|
+| Landing Zones | Secure Foundation Design |
+| Governance | Policy Enforcement |
+| Identity | Centralized Authentication |
+| Security Baselines | Standardization |
+| Subscriptions | Isolation & Segmentation |
+| Monitoring | Central Visibility |
+| Compliance | Regulatory Alignment |
+| Resource Management | Operational Control |
+
+---
+
+# 🛠️ Prerequisites
+
+## Azure Requirements
+
+- Azure Subscription
+- Global Administrator Account
+- Security Administrator
+- Owner or Contributor Access
+
+---
+
+## Microsoft Security Requirements
+
+### Microsoft Entra ID
+
+- Premium P1 or P2 License
+- Conditional Access Enabled
+
+### Microsoft Defender for Cloud
+
+- Defender CSPM Enabled
+
+### Azure Policy
+
+- Built-in Policy Initiatives
+
+### Azure Monitor
+
+- Log Analytics Workspace
+
+### Microsoft Sentinel (Optional)
+
+- Dedicated Sentinel Workspace
+
+---
+
+# 🧪 Lab Scenario
+
+Contoso Corporation is adopting Azure as its primary cloud platform.
+
+The organization requires:
+
+- Enterprise Landing Zones
+- Security Governance
+- Centralized Identity
+- Standard Security Baselines
+- Multi-Subscription Isolation
+- Regulatory Compliance Controls
+
+Your responsibility as a Microsoft Security Architect is to design and validate the secure cloud foundation before workload onboarding.
+
+---
+
+# 🚀 Lab Part 1: Design Azure Landing Zones
+
+---
+
+## Step 1: Understand Landing Zone Architecture
+
+Landing Zones provide:
+
+- Subscription Structure
+- Governance
+- Identity Integration
+- Resource Organization
+- Networking Foundations
+- Security Controls
+
+---
+
+## Step 2: Create Management Group Structure
+
+Navigate to:
+
+```text
+Azure Portal
+→ Management Groups
+```
+
+Create:
+
+```text
+Tenant Root
+│
+├── Platform
+├── Production
+├── Development
+├── Sandbox
+└── Shared Services
+```
+
+---
+
+## Step 3: Validate Landing Zone Alignment
+
+Verify:
+
+✅ Governance
+
+✅ Identity
+
+✅ Security
+
+✅ Networking
+
+✅ Monitoring
+
+---
+
+### Expected Outcome
+
+Secure management hierarchy established.
+
+---
+
+# 🚀 Lab Part 2: Governance Design
+
+---
+
+## Step 1: Review Azure Governance Components
+
+Key Components:
+
+- Management Groups
+- Subscriptions
+- Resource Groups
+- Azure Policy
+- Azure RBAC
+- Tags
+
+---
+
+## Step 2: Create Governance Standards
+
+Examples:
+
+| Standard | Requirement |
+|-----------|-------------|
+| Naming Convention | Mandatory |
+| Resource Tags | Mandatory |
+| Encryption | Mandatory |
+| MFA | Mandatory |
+| Backup | Mandatory |
+
+---
+
+## Step 3: Implement Tagging Strategy
+
+Required Tags:
+
+```text
+Environment
+BusinessOwner
+CostCenter
+Application
+DataClassification
+```
+
+---
+
+### Governance Architecture
+
+```mermaid
+flowchart TD
+
+A[Management Group]
+--> B[Azure Policy]
+
+B --> C[Subscription]
+
+C --> D[Resource Group]
+
+D --> E[Resources]
+```
+
+---
+
+# 🚀 Lab Part 3: Implement Security Baselines
+
+---
+
+## Step 1: Open Microsoft Defender for Cloud
+
+Navigate:
+
+```text
+Azure Portal
+→ Microsoft Defender for Cloud
+```
+
+---
+
+## Step 2: Review Regulatory Compliance
+
+Open:
+
+```text
+Defender for Cloud
+→ Regulatory Compliance
+```
+
+Review:
+
+- Azure Security Benchmark
+- CIS Benchmark
+- NIST Controls
+
+---
+
+## Step 3: Enable Security Recommendations
+
+Validate:
+
+✅ Secure Score
+
+✅ Recommendations
+
+✅ Workload Protections
+
+---
+
+### Expected Outcome
+
+Security baseline established.
+
+---
+
+# 🚀 Lab Part 4: Identity Integration
+
+---
+
+## Step 1: Review Microsoft Entra ID Structure
+
+Navigate:
+
+```text
+Microsoft Entra Admin Center
+```
+
+Review:
+
+- Users
+- Groups
+- Administrative Roles
+- Conditional Access
+
+---
+
+## Step 2: Configure Identity Security
+
+Enable:
+
+```text
+Multi-Factor Authentication
+Conditional Access
+Identity Protection
+```
+
+---
+
+## Step 3: Implement Least Privilege Access
+
+Roles:
+
+| Role | Purpose |
+|--------|----------|
+| Global Administrator | Tenant Management |
+| Security Administrator | Security Operations |
+| Reader | Auditing |
+| Contributor | Resource Administration |
+
+---
+
+### Identity Security Architecture
+
+```mermaid
+flowchart LR
+
+A[User]
+
+A --> B[MFA]
+
+B --> C[Conditional Access]
+
+C --> D[Microsoft Entra ID]
+
+D --> E[Azure Resources]
+```
+
+---
+
+# 🚀 Lab Part 5: Multi-Subscription Strategy
+
+---
+
+## Why Multi-Subscription?
+
+Benefits:
+
+- Security Isolation
+- Cost Separation
+- Regulatory Compliance
+- Operational Boundaries
+- Independent Governance
+
+---
+
+## Step 1: Create Subscription Model
+
+Example:
+
+```text
+Platform Subscription
+
+Production Subscription
+
+Development Subscription
+
+Security Subscription
+
+Networking Subscription
+```
+
+---
+
+## Step 2: Assign Workloads
+
+| Subscription | Purpose |
+|--------------|----------|
+| Production | Customer Workloads |
+| Development | Testing |
+| Security | Logging and Monitoring |
+| Shared Services | Shared Applications |
+
+---
+
+## Step 3: Implement Access Boundaries
+
+Assign RBAC at:
+
+- Management Group Level
+- Subscription Level
+- Resource Group Level
+
+---
+
+### Multi-Subscription Architecture
+
+```mermaid
+flowchart TB
+
+A[Management Group]
+
+A --> B[Production Subscription]
+
+A --> C[Development Subscription]
+
+A --> D[Security Subscription]
+
+B --> E[Workloads]
+
+C --> F[Test Workloads]
+
+D --> G[Defender]
+D --> H[Sentinel]
+D --> I[Log Analytics]
+```
+
+---
+
+# 🚀 Lab Part 6: Azure Policy and Governance Controls
+
+---
+
+## Step 1: Navigate to Azure Policy
+
+```text
+Azure Portal
+→ Policy
+```
+
+---
+
+## Step 2: Assign Built-In Policies
+
+Examples:
+
+- Allowed Locations
+- Allowed VM Sizes
+- Require Resource Tags
+- Require Encryption
+
+---
+
+## Step 3: Review Compliance
+
+Open:
+
+```text
+Policy
+→ Compliance
+```
+
+Validate:
+
+✅ Policy Compliance
+
+✅ Resource Compliance
+
+✅ Governance Enforcement
+
+---
+
+### Expected Outcome
+
+Enterprise governance controls operational.
+
+---
+
+# 🚀 Lab Part 7: Security Architecture Validation
+
+---
+
+## Validate Landing Zones
+
+Review:
+
+### Identity
+
+- MFA Enabled
+- Conditional Access
+
+### Governance
+
+- Policies Applied
+- Tags Applied
+
+### Security
+
+- Defender Enabled
+- Secure Score Improved
+
+### Monitoring
+
+- Azure Monitor Enabled
+
+---
+
+## Architect Review Checklist
+
+| Security Area | Validation |
+|---------------|------------|
+| Landing Zone | ✅ |
+| Identity | ✅ |
+| Governance | ✅ |
+| Monitoring | ✅ |
+| Security Baseline | ✅ |
+| Policy Compliance | ✅ |
+
+---
+
+# 🤖 Automation Section (PowerShell)
+
+---
+
+## Connect to Azure
+
+```powershell
+Connect-AzAccount
+```
+
+---
+
+## List Management Groups
+
+```powershell
+Get-AzManagementGroup
+```
+
+---
+
+## View Azure Subscriptions
+
+```powershell
+Get-AzSubscription
+```
+
+---
+
+## List Assigned Policies
+
+```powershell
+Get-AzPolicyAssignment
+```
+
+---
+
+## Export Policy Assignments
+
+```powershell
+Get-AzPolicyAssignment |
+Export-Csv PolicyAssignments.csv -NoTypeInformation
+```
+
+---
+
+## Review Role Assignments
+
+```powershell
+Get-AzRoleAssignment
+```
+
+---
+
+## Retrieve Secure Score
+
+```powershell
+Get-AzSecuritySecureScore
+```
+
+---
+
+## List Resource Tags
+
+```powershell
+Get-AzResource |
+Select Name,Tags
+```
+
+---
+
+## Export Azure Inventory
+
+```powershell
+Get-AzResource |
+Export-Csv AzureInventory.csv -NoTypeInformation
+```
+
+---
+
+## List Defender Recommendations
+
+```powershell
+Get-AzSecurityTask
+```
+
+---
+
+# 💰 Cost Optimization Best Practices
+
+✅ Use Free Tier Resources During Testing
+
+✅ Use Sandbox Subscription for Labs
+
+✅ Deploy Only Required Resources
+
+✅ Delete Unused Resource Groups
+
+✅ Enable Azure Budgets
+
+✅ Use Azure Advisor Cost Recommendations
+
+✅ Use Shared Log Analytics Workspace
+
+✅ Stop Virtual Machines After Testing
+
+✅ Avoid Premium Services Unless Required
+
+✅ Monitor Subscription Spending Daily
+
+---
+
+# 📸 Evidence Collection
+
+Capture screenshots of the following:
+
+## Screenshot 1
+
+Management Group Hierarchy
+
+---
+
+## Screenshot 2
+
+Landing Zone Architecture
+
+---
+
+## Screenshot 3
+
+Azure Policy Assignments
+
+---
+
+## Screenshot 4
+
+Policy Compliance Dashboard
+
+---
+
+## Screenshot 5
+
+Defender for Cloud Secure Score
+
+---
+
+## Screenshot 6
+
+Conditional Access Policies
+
+---
+
+## Screenshot 7
+
+RBAC Assignments
+
+---
+
+## Screenshot 8
+
+Multi-Subscription Design
+
+---
+
+## Screenshot 9
+
+Tagging Strategy Implementation
+
+---
+
+## Screenshot 10
+
+Governance Compliance Validation
+
+---
+
+# 📊 Success Validation Checklist
+
+| Validation Item | Status |
+|----------------|---------|
+| Landing Zones Designed | ⬜ |
+| Governance Controls Applied | ⬜ |
+| Management Groups Created | ⬜ |
+| Policies Assigned | ⬜ |
+| Security Baseline Established | ⬜ |
+| Identity Integration Completed | ⬜ |
+| Multi-Subscription Model Implemented | ⬜ |
+| Secure Score Reviewed | ⬜ |
+| RBAC Configured | ⬜ |
+| Compliance Verified | ⬜ |
+
+---
+
+# 🎓 Security Architect Design Principles
+
+## Zero Trust
+
+Never Trust, Always Verify.
+
+---
+
+## Least Privilege
+
+Provide only required permissions.
+
+---
+
+## Defense in Depth
+
+Protect:
+
+- Identity
+- Network
+- Applications
+- Data
+- Infrastructure
+
+---
+
+## Governance First
+
+Implement governance before workload deployment.
+
+---
+
+## Subscription Segmentation
+
+Separate workloads for security and operational control.
+
+---
+
+## Continuous Improvement
+
+Regularly review policies, compliance, and security posture.
+
+---
+
+# 📚 Learning Resources
+
+## Microsoft Cloud Adoption Framework
+
+https://learn.microsoft.com/azure/cloud-adoption-framework/
+
+---
+
+## Enterprise-Scale Landing Zones
+
+https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/
+
+---
+
+## Azure Security Benchmark
+
+https://learn.microsoft.com/security/benchmark/
+
+---
+
+## Microsoft Defender for Cloud
+
+https://learn.microsoft.com/azure/defender-for-cloud/
+
+---
+
+## Microsoft Entra ID
+
+https://learn.microsoft.com/entra/
+
+---
+
+## Azure Policy
+
+https://learn.microsoft.com/azure/governance/policy/
+
+---
+
+## Azure Management Groups
+
+https://learn.microsoft.com/azure/governance/management-groups/
+
+---
+
+## Azure Well-Architected Framework
+
+https://learn.microsoft.com/azure/well-architected/
+
+---
+
+# 🏁 Take Away from this Lab
+
+This lab demonstrated how Microsoft Security Architects design secure cloud foundations using the **Microsoft Cloud Adoption Framework**, **Azure Landing Zones**, **Governance Controls**, **Security Baselines**, **Microsoft Entra ID**, and **Multi-Subscription Architectures**.
+
+You learned how to establish enterprise-scale cloud governance, enforce security policies, integrate centralized identity, implement least privilege access, validate compliance requirements, and build scalable landing zones that meet modern security and operational requirements.
+
+> **Key Architect Lesson:** Successful cloud security begins long before applications are deployed. Secure Landing Zones, Governance Controls, Security Baselines, Identity Integration, and Subscription Segmentation form the foundation of a resilient, scalable, and compliant Azure environment aligned with Zero Trust and Microsoft Security best practices.
+
+---
+
+## 📌 Lab Metadata
+
+| Property | Value |
+|-----------|--------|
+| Lab Number | 05 |
+| Domain | Cloud Adoption Framework Security |
+| Architect Focus | Enterprise Landing Zone Security Design |
+| Skill Level | Microsoft Cybersecurity Architect Expert (SC-100) |
+| Estimated Duration | 2–3 Hours |
+| Azure Services | Management Groups, Azure Policy, Defender for Cloud, Microsoft Entra ID |
+| Security Framework | Zero Trust + Microsoft Cloud Adoption Framework |
+| Repository Track | Microsoft Security Architect Expert Labs |
