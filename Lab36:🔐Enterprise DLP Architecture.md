@@ -3,10 +3,10 @@
 
 <p align="center">
 
-![Azure](https://img.shields.io/badge/Microsoft-Purview%20DLP-0078D4?style=for-the-badge&logo=microsoft)
-![Security Architect](https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge)
-![Level](https://img.shields.io/badge/Architecture-Expert-red?style=for-the-badge)
-![Microsoft Security](https://img.shields.io/badge/Data%20Loss%20Prevention-Enterprise%20Protection-blue?style=for-the-badge)
+![](https://img.shields.io/badge/Microsoft-Purview%20DLP-0078D4?style=for-the-badge&logo=microsoft)
+![](https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge)
+![](https://img.shields.io/badge/Architecture-Expert-red?style=for-the-badge)
+![](https://img.shields.io/badge/Data%20Loss%20Prevention-Enterprise%20Protection-blue?style=for-the-badge)
 
 </p>
 
