@@ -3,10 +3,10 @@
 
 <p align="center">
 
-1[.](https://img.shields.io/badge/Microsoft-Purview%20DSPM%20for%20AI-0078D4?style=for-the-badge&logo=microsoft)
-1[.](https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge)
-1[.](https://img.shields.io/badge/Architecture-Expert-red?style=for-the-badge)
-1[.](https://img.shields.io/badge/AI%20Security-Data%20Governance%20%26%20Protection-blue?style=for-the-badge)
+![](https://img.shields.io/badge/Microsoft-Purview%20DSPM%20for%20AI-0078D4?style=for-the-badge&logo=microsoft)
+![](https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge)
+![](https://img.shields.io/badge/Architecture-Expert-red?style=for-the-badge)
+![](https://img.shields.io/badge/AI%20Security-Data%20Governance%20%26%20Protection-blue?style=for-the-badge)
 
 </p>
 
