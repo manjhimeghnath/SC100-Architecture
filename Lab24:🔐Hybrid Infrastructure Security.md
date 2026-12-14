@@ -2,10 +2,12 @@
 ### Securing Active Directory, Hybrid Identity, Azure Arc, and Enterprise Connectivity Across Hybrid Environments
 
 <p align="center">
-![Azure] https://img.shields.io/badge/Hybrid-Security-0078D4?style=for-the-badge&logo=microsoftazure
-![Security Architect] https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge
-![Level] https://img.shields.io/badge/Level-Expert-red?style=for-the-badge
-![Microsoft Hybrid] https://img.shields.io/badge/Microsoft-Hybrid%20Identity-blue?style=for-the-badge
+
+![Azure]_https://img.shields.io/badge/Hybrid-Security-0078D4?style=for-the-badge&logo=microsoftazure
+![Security Architect]_https://img.shields.io/badge/SC--100-Security%20Architect-green?style=for-the-badge
+![Level]_https://img.shields.io/badge/Level-Expert-red?style=for-the-badge
+![Microsoft Hybrid]_https://img.shields.io/badge/Microsoft-Hybrid%20Identity-blue?style=for-the-badge
+
 </p>
 
 ---
