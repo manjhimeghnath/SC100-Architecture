@@ -3,10 +3,10 @@
 
 <p align="center">
 
-(https://img.shields.io/badge/Microsoft-365%20Copilot-0078D4?style=for-the-badge&logo=microsoft)
-(https://img.shields.io/badge/AI-Security%20Architecture-green?style=for-the-badge)
-(https://img.shields.io/badge/Public%20Speaker-Microsoft%20Security%20Evangelist-red?style=for-the-badge)
-(https://img.shields.io/badge/Agentic%20AI-Zero%20Trust%20Governance-blue?style=for-the-badge)
+![](https://img.shields.io/badge/Microsoft-365%20Copilot-0078D4?style=for-the-badge&logo=microsoft)
+![](https://img.shields.io/badge/AI-Security%20Architecture-green?style=for-the-badge)
+![](https://img.shields.io/badge/Public%20Speaker-Microsoft%20Security%20Evangelist-red?style=for-the-badge)
+![](https://img.shields.io/badge/Agentic%20AI-Zero%20Trust%20Governance-blue?style=for-the-badge)
 
 </p>
 
